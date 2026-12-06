@@ -5,7 +5,7 @@ I like shipping complete products end to end — from database design to the UI 
 
 - 🎓 MSc student in Electrical & Electronics Engineering (computer science track) at **Pamukkale University** · BSc in Computer Engineering, **Istanbul University**
 - 🔭 Currently building **[AstroSitus](https://astrositus.com)** — an astrology & astro-cartography platform (Next.js + FastAPI)
-- 🎮 Also making browser games: a crypto trading game and an HTML5 games portal
+- 🎮 Also making browser games: a crypto trading game and an HTML5 games portal (private for now)
 - 🌍 Based in Denizli, Türkiye · open to remote work
 
 ## 🛠 Tech stack
@@ -26,7 +26,6 @@ I like shipping complete products end to end — from database design to the UI 
 | [diyetsiten](https://github.com/ksutoglu/diyetsiten) | Dietitian website with health calculators, recipes and a custom admin panel ([live](https://donusumhareketi.com)) | Astro · Sanity |
 | [fashion-recommender](https://github.com/ksutoglu/fashion-recommender) | Image-based product recommender with ResNet50 embeddings ([demo](https://fashion-recommender-kazim-sutoglu.streamlit.app/)) | TensorFlow · Streamlit |
 | [bart-ridership-analysis](https://github.com/ksutoglu/bart-ridership-analysis) | 13M-row analysis of San Francisco metro ridership with a commute prediction model | pandas · scikit-learn |
-| [gameofhtml-backend](https://github.com/ksutoglu/gameofhtml-backend) | REST API for an HTML5 games portal — catalogue, comments, ratings | Flask · SQLite |
 
 ## 📫 Contact
 
