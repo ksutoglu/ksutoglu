@@ -10,11 +10,11 @@ I like shipping complete products end to end — from database design to the UI 
 
 ## 🛠 Tech stack
 
-**Web:** TypeScript · Next.js · React · Astro · Tailwind CSS · Node.js
-**Backend & data:** Python · FastAPI · Flask · Supabase / PostgreSQL · SQLite · Sanity CMS
-**Automation:** Google Apps Script · Telegram Bot API · REST APIs · webhooks
-**Data science:** pandas · scikit-learn · TensorFlow / Keras · Streamlit · Jupyter
-**DevOps:** Docker · Vercel · Dokploy · Linux VPS
+- **Web:** TypeScript · Next.js · React · Astro · Tailwind CSS · Node.js
+- **Backend & data:** Python · FastAPI · Flask · Supabase / PostgreSQL · SQLite · Sanity CMS
+- **Automation:** Google Apps Script · Telegram Bot API · REST APIs · webhooks
+- **Data science:** pandas · scikit-learn · TensorFlow / Keras · Streamlit · Jupyter
+- **DevOps:** Docker · Vercel · Dokploy · Linux VPS
 
 ## 📌 Featured projects
 
